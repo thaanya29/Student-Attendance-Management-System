@@ -1,0 +1,85 @@
+<html>
+    <head>
+        <title> student attendance management </title>
+        <style>
+            .student{
+            border:3px solid black;
+            border-bottom: 3px solid black;
+            background-color:whitesmoke;
+            color:black;
+            padding:35px;
+            border-radius: 15px;
+            margin:40px;
+            }
+            .student h1{
+                color: blueviolet;
+                text-align: center;
+            }
+            .student label{
+                display: block;
+                font-size: 17px;
+                font-weight: bold;
+                margin-top: 18px ;
+            }
+            .student input,select{
+                border: 1px solid black;
+                border-radius: 6px;
+                font-size: 16px;
+                padding: 12px;
+                width: 40%;
+                box-sizing: border-box;
+
+            }
+            .back{
+                text-align: center;
+                color: brown;
+            }
+            .back button
+            {
+                width:30%;
+            padding: 12px;
+            background-color: navy;
+            color: white;
+            border-radius: 6px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="student">
+            <h1> <b> MARK ATTENDANCE </b></h1>
+            <center>
+            <form>
+                <label for="date">Select Date </label>
+                <input type="date" placeholder="date"><br></br>
+                <label for="reg.no">Register Number</label> 
+                <input type="text" placeholder="Register Number"><br></br>
+                <label for="text">Student Name</label>
+                <input type="text" placeholder="Enter Your Name"><br></br>
+                <label for="subject">Select Subject</label>
+                <select type="subjet" name=" subject">
+                    <option value="">Choose Subject</option>
+                    <option value="c programming">C Programming</option>
+                    <option value="maths">Maths</option>
+                    <option value="chemistry">Chemistry</option>
+                    <option value="physics">Physics</option>
+                    <option value="BEE">BEE</option>
+                    <option value="english">English</option>
+                    <option value="tamil">Tamil</option>
+                 </select><br></br>
+                 <label for="status">Attendance Status </label>
+                 <select type="status" name="status">
+                    <option value="">Choose Status</option>
+                    <option value="present">Present</option>
+                    <option value="absent">Absent</option>
+                 </select>
+                </form>
+                 <center>
+        
+        </div>
+        <div class="back">
+        <button type="button" onclick="window.location.href='Dashboard.html';">Back</button>
+       <p><button type="button" onclick="window.location.href='student record.html';">Next Page</button></p>
+       </div>
+
+    </body>
+</html>

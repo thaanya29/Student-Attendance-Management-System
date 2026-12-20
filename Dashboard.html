@@ -1,0 +1,147 @@
+<html>
+    <head>
+        <title> student attendance management </title>
+        <style>
+        .header{
+            border:2px solid black;
+            background-color:navy;
+            color:white;
+            padding:20px;
+        }
+        
+        .cards{
+            display:grid;
+            grid-template-columns:repeat(2, 1fr);
+            gap:20px;
+            margin: 25px;
+
+        }
+        .card{
+            background-color: blueviolet;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px brown;
+        }
+        .card h3{
+            color: violet;
+            margin-bottom: 15px;
+        }
+        .card p{
+            color:black;
+        }
+        .heading {
+            background-color: lightblue;
+            color: black;
+            text-align: center;
+            border-radius: 10px;
+            padding: 20px;
+        }
+        .table{
+            width: 100%;
+            font-size:18px;
+            padding: 20px;
+            border-collapse: collapse;
+            border-color: brown;
+            border-radius: 5px;
+        }
+        .table th{
+            padding: 15px;
+            border: 1px solid black;
+            text-align: center;
+            background-color:lightcoral ;
+            font-size: bold;
+        }
+        .marking button{
+            width:30%;
+            padding: 12px;
+            background-color: navy;
+            color: white;
+            border-radius: 6px;
+               }
+        </style>
+        </head>
+        <body>
+            <div class="heading">
+                <center>
+                <h1> <b> Department:Computer Science And Engineering</b></h1>
+                </center>
+            </div>
+    <div class="cards">
+        <div class="card">
+            <h3> Total Students </h3>
+            <p>5</p>
+        </div>
+        <div class="card">
+            <h3> Present Today </h3>
+            <p> 5</p>
+        </div>
+        <div class="card">
+            <h3> Absent Today </h3>
+            <p> 0 </p>
+        </div>
+        <div class="card">
+        <h3> Attendance % </h3>
+        <p> 100%</p>
+        </div>
+    </div>
+    <div class="heading">
+                <center>
+                <h1> <b> Student List </b></h1>
+                </center>
+    </div>
+    <div class="table">
+    <table border="1" width="1500" height="250">
+    <tr>
+        <th> S.no</th>
+        <th> Name </th>
+        <th> Reg.no</th>
+        <th> Dept </th>
+        <th> Status </th>
+    </tr>
+<tr>
+    <td>01</td>
+    <td> THAANYA.K.S </td>
+    <td> 732226CS206 </td>
+    <td> CSE-A </td>
+    <td> Present </td>
+</tr>
+<tr>
+    <td>02</td>
+    <td> THANIKAA.G </td>
+    <td> 732226CS207 </td>
+    <td> CSE-A </td>
+    <td> Present </td>
+</tr>
+<tr>
+    <td>03</td>
+    <td> DHARANI.S </td>
+    <td> 732226CS208 </td>
+    <td> CSE-A </td>
+    <td> Absent </td>
+</tr>
+<tr>
+    <td>04</td>
+    <td> SUBI.D.K  </td>
+    <td> 732226CS209</td>
+    <td> CSE-A </td>
+    <td> Present </td>
+</tr>
+<tr>
+    <td>05</td>
+    <td> SUDEEP.A</td>
+    <td> 732226CS300 </td>
+    <td> CSE-A </td>
+    <td> Present </td>
+</tr>
+</table>
+</div>
+<div class="marking">
+    <form>
+<center>
+<button type="button" onclick="window.location.href='students.html';">Attendance Marking</button>
+</center>
+</form>
+</div>
+        </body>
+</html>
